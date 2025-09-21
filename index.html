@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>REVATHI— Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <nav>
+      <a href="#home" class="logo">REVATHI</a>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO / LANDING -->
+  <section id="home" class="hero">
+    <div class="intro">
+      <h1>Hi, I am</h1>
+      <h2><span id="typing"></span></h2>
+      <div class="hero-buttons">
+        <a href="#about" class="btn">About Me</a>
+        <a href="#projects" class="btn">Latest Works</a>
+      </div>
+    </div>
+
+    <div class="profile">
+      <img src="assets/r3.jpeg" alt="Profile photo">
+    </div>
+  </section>
+
+  <!-- ABOUT (Resume-like details) -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I am currently a B.Tech student specializing in Computer Science and Engineering,
+       with a keen interest in Artificial Intelligence and emerging technologies.I enjoy
+       learning new programming languages, solving real-world problems through projects, 
+       and exploring innovative solutions. I am proactive, eager to enhance my skills, and
+       passionate about applying technology to make a positive impact. In addition to academics,
+       I like participating in coding challenges, hackathons, and collaborative projects that 
+       help me grow both technically and personally.</p>
+
+    <div class="two-col">
+      <div>
+        <h3>🎓 Education</h3>
+        <ul>
+          
+          <h3>B.Tech in Computer Science & Engineering (Artificial Intelligence)</h3>
+          <li>Kakinada Institute of Engineering and Technology for Women, 2022–2026</li>
+
+          <h3>Intermediate (MPC)</h3>
+          <li>Vidhyanidhi Junior College , 2020–2022</li>
+
+          <h3>SSC</h3>
+          <li>Government High School , 2019–2020</li>
+          </ul>
+
+        <h3>🛠 Technical Skills</h3>
+        <ul>
+          <li>Python, SQL</li>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Machine Learning, scikit-learn</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>📂 Projects</h3>
+        <ul>
+          <li>Fake Job Detection — Python, ML</li>
+          <li>Leave Approval — Python, Flask</li>
+          <li>Portfolio Website — HTML/CSS/JS</li>
+        </ul>
+
+        <h3>🏆 Certifications</h3>
+        <ul>
+          <li>IBM AI/ML</li>
+          <li>FMML IIIT-H</li>
+        </ul>
+
+        <h3>📄 Resume</h3>
+        <!-- replace resume.pdf with your file name -->
+        <a href="assets/resume.pdf" target="_blank" class="btn" download>Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="project-card">💻 Fake Job Detection</div>
+      <div class="project-card">🌐 Portfolio Website</div>
+      <div class="project-card">📊 Leave Approval Website</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
